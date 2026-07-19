@@ -45,3 +45,22 @@ components and rendered in JSX.
 - How Tailwind utility classes affect spacing, color, and typography.
 - How shadcn/ui components are structured.
 - How TypeScript types can describe a future morning brief.
+
+## Concepts Introduced By The Static Dashboard
+
+### Data Model
+
+The file `src/data/market-snapshot.ts` defines the shape of the sample market
+data before the UI renders it. This is similar to deciding the columns of a
+DataFrame before running analysis.
+
+### Component Reuse
+
+The file `src/components/market-section.tsx` renders any market section that
+matches the expected data shape. The same component can display equities, rates,
+FX, commodities, or volatility.
+
+### Static Prototype
+
+The first dashboard uses fake/sample values on purpose. This lets Atlas test
+what the morning briefing should look like before connecting live market data.
